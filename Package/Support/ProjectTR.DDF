@@ -1,0 +1,37 @@
+.OPTION EXPLICIT
+.Set Cabinet=off
+.Set Compress=off
+.Set MaxDiskSize=CDROM
+.Set ReservePerCabinetSize=6144
+.Set DiskDirectoryTemplate=".."
+.Set CompressionType=MSZIP
+.Set CompressionLevel=7
+.Set CompressionMemory=21
+.Set CabinetNameTemplate="ProjectTiritas.CAB"
+"Setup.Lst"
+"setup.exe"
+.Set Cabinet=on
+.Set Compress=on
+"ProjectTiritas.exe"
+"msvbvm60.dll"
+"OLEAUT32.DLL"
+"OLEPRO32.DLL"
+"ASYCFILT.DLL"
+"STDOLE2.TLB"
+"COMCAT.DLL"
+"ACEDAO.DLL"
+"EXCEL.EXE"
+"msado28.tlb"
+"mscomct2.ocx"
+"mscomctl.OCX"
+"SETUP1.EXE"
+"VB6STKIT.DLL"
+"ST6UNST.EXE"
+"81.ico"
+"229.ico"
+"245.ico"
+"bullet_add.ico"
+"bullet_red.ico"
+"print.ico"
+"redo.ico"
+"tick.ico"

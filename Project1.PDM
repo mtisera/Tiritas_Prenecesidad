@@ -1,0 +1,217 @@
+[Root]
+Most Recent Package=Standard Setup Package1
+
+[Package|Standard Setup Tiritas|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Users\marco\Documents\Proyecto CT\Tiritas2\Package
+
+[Package|Standard Setup Tiritas|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Tiritas|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Tiritas|Files Found]
+
+[Package|Standard Setup Tiritas|Files Released]
+
+[Package|Standard Setup Tiritas|Missing Dependency Information]
+
+[Package|Standard Setup Tiritas|Out-of-Date Dependency Information]
+
+[Package|Standard Setup Tiritas|Files Added]
+
+[Package|Standard Setup Tiritas|Files Removed]
+
+[Package|Standard Setup Tiritas|Files In Project]
+C:\Users\marco\Documents\Proyecto CT\ProjectTiritas.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=Yes
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\mscomctl.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Standard Setup Tiritas|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Tiritas|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Tiritas|Install Locations]
+C:\Users\marco\Documents\Proyecto CT\ProjectTiritas.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=$(AppPath)
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=$(WinSysPath)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\mscomctl.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Standard Setup Tiritas|Configure Shared Files]
+Applicable=Yes
+C:\Users\marco\Documents\Proyecto CT\ProjectTiritas.exe=No
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=No
+
+[Package|Standard Setup Tiritas|Distribution]
+Type=single
+Size=
+Title=ProjectTR
+
+[Package|Standard Setup Tiritas|IconGroups]
+Group0=ProjectTR
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Tiritas|ProjectTR]
+Icon1=ProjectTiritas.exe
+Title1=ProjectTR
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Standard Setup Package1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=e:\PackTiritas
+
+[Package|Standard Setup Package1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package1|Files Found]
+
+[Package|Standard Setup Package1|Files Released]
+
+[Package|Standard Setup Package1|Missing Dependency Information]
+
+[Package|Standard Setup Package1|Out-of-Date Dependency Information]
+
+[Package|Standard Setup Package1|Files Added]
+c:\users\marco\documents\proyecto ct\tiritas2\81.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\229.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\245.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\bullet_add.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\bullet_red.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\print.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\redo.ico=
+c:\users\marco\documents\proyecto ct\tiritas2\tick.ico=
+
+[Package|Standard Setup Package1|Files Removed]
+
+[Package|Standard Setup Package1|Files In Project]
+C:\Users\marco\Documents\Proyecto CT\ProjectTiritas.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=Yes
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\mscomctl.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\81.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\229.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\245.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\bullet_add.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\bullet_red.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\print.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\redo.ico=Yes
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\tick.ico=Yes
+
+[Package|Standard Setup Package1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package1|Install Locations]
+C:\Users\marco\Documents\Proyecto CT\ProjectTiritas.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=$(AppPath)
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=$(WinSysPath)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\mscomctl.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\81.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\229.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\245.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\bullet_add.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\bullet_red.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\print.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\redo.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\tick.ico=$(AppPath)
+
+[Package|Standard Setup Package1|Configure Shared Files]
+Applicable=Yes
+C:\Users\marco\Documents\Proyecto CT\ProjectTiritas.exe=No
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\81.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\229.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\245.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\bullet_add.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\bullet_red.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\print.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\redo.ico=No
+C:\Users\marco\Documents\Proyecto CT\Tiritas2\tick.ico=No
+
+[Package|Standard Setup Package1|Distribution]
+Type=single
+Size=
+Title=ProjectTR
+
+[Package|Standard Setup Package1|IconGroups]
+Group0=ProjectTR
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Package1|ProjectTR]
+Icon1=ProjectTiritas.exe
+Title1=ProjectTR
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Standard Setup Package1|Package]
+PackageFolder=e:\PackTiritas
+ProjectFolder=C:\Users\marco\Documents\Proyecto CT\Tiritas2
+ServerSideCab=
+File1=e:\PackTiritas\setup.exe
+File2=e:\PackTiritas\Setup.Lst
+File3=e:\PackTiritas\ProjectTiritas.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
